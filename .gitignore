@@ -1,0 +1,10 @@
+data/
+models/
+plots/
+.env
+.venv/
+__pycache__/
+.pytest_cache/
+.ipynb_checkpoints/
+reports/
+*.log
