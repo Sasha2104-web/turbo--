@@ -4,6 +4,15 @@
 
 ![Окно с прогнозом](docs/app.png)
 
+## Отчёты
+
+| Работа | Word | PDF |
+|---|---|---|
+| ЛР1 · Обработка и очистка | [Скачать](https://github.com/Sasha2104-web/turbo--/raw/refs/heads/work/docs/reports/LR1.docx) | [Открыть](docs/reports/LR1.pdf) |
+| ЛР2 · Разведочный анализ | [Скачать](https://github.com/Sasha2104-web/turbo--/raw/refs/heads/work/docs/reports/LR2.docx) | [Открыть](docs/reports/LR2.pdf) |
+| ЛР3 · Статистика, ряды и модели | [Скачать](https://github.com/Sasha2104-web/turbo--/raw/refs/heads/work/docs/reports/LR3.docx) | [Открыть](docs/reports/LR3.pdf) |
+| ЛР4 · REST API и приложение | [Скачать](https://github.com/Sasha2104-web/turbo--/raw/refs/heads/work/docs/reports/LR4.docx) | [Открыть](docs/reports/LR4.pdf) |
+
 ## Установка
 
 Нужны Git, Python 3.12.14 с Tk, Poetry 2 и около 10 ГБ свободного места для проекта с базами. Проверено на Linux. На Debian и Ubuntu для системного Python установите Tk командой `sudo apt install python3-tk`. Версия Tk должна подходить к вашему интерпретатору.
