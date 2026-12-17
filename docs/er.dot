@@ -1,0 +1,7 @@
+digraph markets {
+ graph [rankdir=LR,bgcolor="white",pad=.2]
+ node [shape=record,fontname="DejaVu Sans",fontsize=13,style=filled,fillcolor="#E7F5F5",color="#127477",margin=.14]
+ market [label="{market|PK  id · integer\lUQ  symbol · text\l}"]
+ candle [label="{candle|PK, FK  market_id · integer\lPK  ts · bigint (UTC)\l|open, high, low, close · real*\lvolume, quote_asset_volume · real*\lnumber_of_trades · integer\ltaker_buy_base_asset_volume · real*\ltaker_buy_quote_asset_volume · real*\lminutes · integer\l}"]
+ market -> candle [label=" 1  :  N ",color="#127477"]
+}

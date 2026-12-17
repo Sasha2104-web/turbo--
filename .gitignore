@@ -6,5 +6,5 @@ plots/
 __pycache__/
 .pytest_cache/
 .ipynb_checkpoints/
-reports/
+/reports/
 *.log
