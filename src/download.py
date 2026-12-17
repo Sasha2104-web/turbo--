@@ -16,7 +16,7 @@ def catalog():
 
 def select(files,budget=5_000_000_000):
  def rank(f):
-  name=f['name'].upper()
+  name=f['name'].upper().replace('-','')
   return (not bool(re.search('1MIN|1M/|1M[._]',name)),not any(s in name for s in ('BTCUSDT','ETHUSDT','BNBUSDT')), 'USDT' not in name,-int(f.get('totalBytes',0)))
  out=[]
  for f in sorted(files,key=rank):
