@@ -73,7 +73,7 @@ poetry run python -c "from src.features import lexicon; lexicon()"
 poetry run python -m src.clusters
 ```
 
-Тесты изолированы от исходного набора. Таблицы создаются в reports, графики в plots. [Блокноты](notebooks) открываются в Jupyter или VS Code с ядром Poetry. Порядок 01–08. Для [Colab](https://colab.research.google.com/github/Sasha2104-web/turbo--/blob/work/notebooks/colab.ipynb) загрузите data/interim/sample.parquet.
+Тесты изолированы от исходного набора. Таблицы создаются в reports, графики в plots. [Блокноты](notebooks) открываются в Jupyter или VS Code с ядром Poetry. Порядок 01–08. [Выполненный блокнот Google Colab](https://colab.research.google.com/drive/1yLYcBIxRb5wGYClYfyLR87y_JVLMpAr5?usp=sharing) · [Копия с результатами](notebooks/colab.ipynb). Код загружает ADA-USDT через Kaggle и выбирает первые 200 000 строк.
 
 ## Базы
 
