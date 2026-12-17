@@ -6,6 +6,8 @@
 
 ## Отчёты
 
+[ЛР1 · Пошаговая очистка](notebooks/01_overview.ipynb) · [Артефакты и журнал проверок](docs/lab1)
+
 | Работа | Word | PDF |
 |---|---|---|
 | ЛР1 · Обработка и очистка | [Скачать](https://github.com/Sasha2104-web/turbo--/raw/refs/heads/work/docs/reports/LR1.docx) | [Открыть](docs/reports/LR1.pdf) |
